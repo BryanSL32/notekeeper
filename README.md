@@ -50,12 +50,12 @@ notekeeper/
 ## Cara Menjalankan Proyek
 1. **Clone repositori ini**
    ```bash
-   git clone []
+   git clone [https://github.com/BryanSL32/notekeeper.git]
    ```
 
 2. **Masuk ke direktori proyek**
    ```bash
-   cd 
+   cd notekeeper
    ```
 
 3. **Instal dependensi**
